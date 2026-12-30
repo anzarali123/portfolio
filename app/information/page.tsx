@@ -15,7 +15,7 @@ const timelineData = [
     website: "https://liminalcustody.com/",
     role: "Software Engineer, Full Stack",
     duration: "Sep 2025 – Present",
-    location: "Hyderabad, India",
+    location: "Bangalore, India · Hyderabad until Jul 2026",
     description:
       "Working on the backend of a wallet infrastructure platform used by banks and enterprises. My work spans cross-chain swap integrations, transaction signing flows, EVM speed-up logic, and contributing to the blockchain parser and MPC signer service.",
   },
@@ -25,7 +25,7 @@ const timelineData = [
     website: "https://www.aerchain.io/",
     role: "Software Development Engineer I, Full Stack",
     duration: "Aug 2024 – Aug 2025",
-    location: "Bengaluru, India",
+    location: "Bangalore, India",
     description:
       "Worked on a B2B procurement platform as a full-stack engineer. Built RESTful APIs, a real-time vendor auction flow using WebSockets, and frontend components across procurement modules including invoices, POs, RFQs, and requisitions.",
   },

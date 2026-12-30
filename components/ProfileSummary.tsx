@@ -17,7 +17,7 @@ export const ProfileSummary: React.FC = () => {
               typeSpeed={120}
             />
           </div>
-          <p className="text-gray-500">A Software Developer based in India</p>
+          <p className="text-gray-500">A Software Developer based in Bangalore, India</p>
         </div>
         <p className="lg:text-xl text-lg leading-relaxed text-slate-600">
           I work in IT, focusing on amazing projects and consistently delivering
@@ -31,7 +31,7 @@ export const ProfileSummary: React.FC = () => {
         </p>
         <Link
           download
-          href="https://drive.google.com/file/d/1K3rEQY9G_BWq-bPTGrk4avKw_udg2l-a/view?usp=sharing"
+          href="https://drive.google.com/file/d/1gkdjbvkpbPyfKbhcFru6cM5NL9pCbq62/view?usp=sharing"
           className="w-full"
           target="_blank"
         >
